@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>feliznewyear ✨</title>
+  <meta name="description" content="Antes de que acabe el año tenía que compartirles esto. Sube el volumen para ver el resumen privado del grupo 2026 → 2027." />
+
+  <!-- Open Graph / WhatsApp Preview (100% irresistible & legítimo) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wolfincit.github.io/feliznewyear/" />
+  <meta property="og:title" content="feliznewyear ✨ · Recap Privado del Grupo" />
+  <meta property="og:description" content="Edité esto con los mejores momentos del año. Activa el audio antes de abrir tu mensaje de Año Nuevo 🥂" />
+  <meta property="og:image" content="https://wolfincit.github.io/feliznewyear/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#05050a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080812'/%3E%3Cpath d='M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5z' fill='%23f6d57a'/%3E%3C/svg%3E" />
+
+  <!-- Editorial Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient WebGL-style 2D Interactive Canvas (Bokeh, Stardust, Fireworks) -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Floating social proof bubbles on landing -->
+  <div id="reaction-stream" class="reaction-stream" aria-hidden="true"></div>
+
+  <!-- Top Telemetry Bar -->
+  <header class="top-bar" id="top-bar">
+    <div class="status-pill" id="status-pill">
+      <span class="pulse-dot"></span>
+      <span id="status-text">CÁPSULA PRIVADA · EDICIÓN 2026</span>
+    </div>
+    <div class="countdown-chip" id="countdown-chip" title="Cuenta regresiva Año Nuevo">
+      <span class="mono-label">2027 EN</span>
+      <span id="countdown-timer" class="mono-digits">00:00:00</span>
+    </div>
+  </header>
+
+  <main class="stage-root">
+    <!-- =========================================================
+         STAGE 1: PERSUASIVE LUXURY VAULT LANDING (ANTI-GENERIC)
+         ========================================================= -->
+    <section id="stage-landing" class="stage stage-active" aria-label="Cápsula Privada 2026">
+      <div class="vault-perspective">
+        <article class="vault-card" id="vault-card">
+          <div class="card-spotlight" id="card-spotlight"></div>
+          <div class="card-sheen"></div>
+          <div class="card-border-glow"></div>
+
+          <div class="card-inner">
+            <!-- Header Tag -->
+            <div class="card-meta">
+              <span class="chip-gold">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                ACCESO EXCLUSIVO DEL GRUPO
+              </span>
+              <span class="mono-id">#NYE-26/27</span>
+            </div>
+
+            <!-- STEP 1A: SEALED INVITATION -->
+            <div id="step-sealed" class="step-pane step-visible">
+              <div class="seal-orb" aria-hidden="true">
+                <div class="seal-ring ring-outer"></div>
+                <div class="seal-ring ring-inner"></div>
+                <div class="seal-core">
+                  <svg id="lock-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+
+              <h1 class="hero-title">
+                Nuestro <span class="serif-italic">Recap</span> 2026
+              </h1>
+              <p class="hero-sub">
+                Armé algo especial antes de las 12 con los mejores momentos y una dedicatoria para todo el grupo. <strong>No te lo saltes.</strong>
+              </p>
+
+              <!-- Persuasive Social Proof Strip -->
+              <div class="social-proof">
+                <div class="avatar-stack" aria-hidden="true">
+                  <span class="av av-1">A</span>
+                  <span class="av av-2">M</span>
+                  <span class="av av-3">J</span>
+                  <span class="av av-4">+4</span>
+                </div>
+                <div class="proof-copy">
+                  <span class="proof-headline"><strong>5 del grupo</strong> ya abrieron la cápsula</span>
+                  <span class="proof-quote">«bro no me esperaba el final 😭🔥»</span>
+                </div>
+              </div>
+
+              <!-- Volume-Up UX Persuasion Bar -->
+              <div class="audio-hint-card">
+                <div class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="audio-hint-text">
+                  <strong>Audio Envolvente HD</strong>
+                  <span>Sube el volumen antes de entrar — incluye música y mensaje final</span>
+                </div>
+              </div>
+
+              <!-- Magnetic Liquid Gold Primary CTA -->
+              <div class="cta-wrap">
+                <button id="btn-unlock" class="btn-magnetic btn-gold" type="button">
+                  <span class="btn-shine"></span>
+                  <span class="btn-label">
+                    <span>Desbloquear Cápsula 2026</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </span>
+                </button>
+                <p class="micro-trust">Disponible solo por Año Nuevo · Duración ~35 seg</p>
+              </div>
+            </div>
+
+            <!-- STEP 1B: KINETIC DECRYPTION CHOREOGRAPHY -->
+            <div id="step-decrypt" class="step-pane">
+              <div class="decrypt-visual">
+                <div class="scanner-ring"></div>
+                <div class="decrypt-percent" id="decrypt-percent">0%</div>
+              </div>
+              <h2 class="decrypt-title">Desencriptando recuerdos...</h2>
+              <ul class="decrypt-log" id="decrypt-log">
+                <li data-step="0"><span class="dot"></span> Verificando acceso del grupo</li>
+                <li data-step="1"><span class="dot"></span> Sincronizando pista de audio HD</li>
+                <li data-step="2"><span class="dot"></span> Preparando dedicatoria 2027 ✨</li>
+              </ul>
+              <div class="progress-rail">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+            </div>
+
+            <!-- STEP 1C: PEAK ANTICIPATION PLAY TRIGGER (GUARANTEES UNMUTED AUTOPLAY) -->
+            <div id="step-ready" class="step-pane">
+              <div class="ready-preview">
+                <div class="preview-blur-bg"></div>
+                <div class="preview-badge">HD · 60 FPS · AUDIO LISTO</div>
+                <div class="play-pulse-wrap">
+                  <span class="play-halo"></span>
+                  <span class="play-halo halo-2"></span>
+                  <div class="play-disc">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                  </div>
+                </div>
+                <div class="preview-caption">Recap_Grupo_2026_Final_Edit.mp4</div>
+              </div>
+
+              <h2 class="ready-title">¡Cápsula desbloqueada!</h2>
+              <p class="ready-sub">
+                🔊 <strong>Sube bien el volumen</strong> y dale play para ver el video completo del grupo.
+              </p>
+
+              <div class="cta-wrap">
+                <button id="btn-play-now" class="btn-magnetic btn-gold btn-pulse-gold" type="button">
+                  <span class="btn-shine"></span>
+                  <span class="btn-label">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    <span>REPRODUCIR RECAP AHORA</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 2: CINEMA TROLL PLAYER (VIDEO 1 -> VIDEO 2 SEAMLESS)
+         ========================================================= -->
+    <section id="stage-cinema" class="stage" aria-label="Reproducción del Video">
+      <div class="cinema-shell" id="cinema-shell">
+        <div class="cinema-hud">
+          <div class="troll-banner" id="troll-banner">
+            <span class="live-tag" id="cinema-tag">EN VIVO</span>
+            <span id="cinema-headline">Cargando recuerdo...</span>
+          </div>
+          <div class="phase-dots" aria-hidden="true">
+            <span class="p-dot active" id="pdot-1"></span>
+            <span class="p-dot" id="pdot-2"></span>
+            <span class="p-dot" id="pdot-3"></span>
+          </div>
+        </div>
+
+        <div class="video-frame-wrap" id="video-frame-wrap">
+          <video id="prank-video-1" class="prank-video" playsinline webkit-playsinline="true" x5-playsinline="true" preload="auto"></video>
+          <video id="prank-video-2" class="prank-video hidden" playsinline webkit-playsinline="true" x5-playsinline="true" preload="auto"></video>
+          <!-- Transparent interaction shield during troll so friends don't accidentally pause immediately -->
+          <div class="video-shield" id="video-shield"></div>
+
+          <!-- Instant sound-rescue overlay ONLY if browser forcibly muted playback -->
+          <button id="btn-unmute-rescue" class="unmute-rescue hidden" type="button">
+            🔊 TOCA PARA ACTIVAR SONIDO
+          </button>
+
+          <!-- Brief mischievous intermission flash between Video 1 and Video 2 -->
+          <div id="intermission-overlay" class="intermission-overlay hidden">
+            <div class="intermission-text">
+              <span class="inter-kicker">OK YA EN SERIO...</span>
+              <span class="inter-main">AHORA SÍ EL MENSAJE REAL 💀</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cinema-footer">
+          <div class="cinema-progress-wrap">
+            <div class="cinema-progress-bar" id="cinema-progress-bar"></div>
+          </div>
+          <div class="cinema-controls-row">
+            <button id="btn-dodge-skip" class="btn-ghost-troll" type="button">
+              Saltar troleo ⏭️
+            </button>
+            <button id="btn-manual-next" class="btn-subtle-rescue hidden" type="button">
+              ¿Se trabó el video? Continuar →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 3: WHOLESOME FULL HD GIF FINALE
+         ========================================================= -->
+    <section id="stage-finale" class="stage" aria-label="Feliz Año Papus">
+      <div class="finale-shell">
+        <div class="finale-badge">
+          <span>🥂</span> YA SIN TROLEO · DE CORAZÓN <span>✨</span>
+        </div>
+
+        <div class="gif-showcase">
+          <div class="gif-glow-border"></div>
+          <img
+            id="finale-gif"
+            src="./feliz-ano-papus-hd.gif"
+            alt="Feliz Año Papus — Son el mejor grupo y esto no se lo digo a cualquier grupo"
+            class="finale-gif-img"
+            width="1920"
+            height="1080"
+          />
+          <span class="hd-pill">GIF · FULL HD 1080p</span>
+        </div>
+
+        <div class="finale-copy">
+          <h2 class="finale-title"><span class="gradient-text">¡Feliz Año 2027, Papus!</span> <span class="emoji-plain" aria-hidden="true">🎆</span></h2>
+          <p class="finale-message">
+            Fuera de broma: <strong>son el mejor grupo y esto no se lo digo a cualquier grupo.</strong> Gracias por las risas, las trasnochadas y cada locura de este año. ¡Que se venga un 2027 legendario! 🥂🔥
+          </p>
+        </div>
+
+        <div class="finale-actions">
+          <button id="btn-fireworks" class="btn-magnetic btn-gold btn-sm" type="button">
+            <span class="btn-shine"></span>
+            <span class="btn-label">🎆 Lanzar más fuegos</span>
+          </button>
+          <a href="./feliz-ano-papus-hd.gif" download="feliz-ano-papus-full-hd.gif" class="btn-glass">
+            ⬇️ Descargar GIF Full HD
+          </a>
+          <button id="btn-replay" class="btn-glass" type="button">
+            🔁 Repetir troleo
+          </button>
+          <button id="btn-share" class="btn-glass" type="button">
+            🔗 Copiar link
+          </button>
+        </div>
+        <p id="share-toast" class="share-toast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
